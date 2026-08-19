@@ -202,11 +202,11 @@
 
   /* ---- running image banner ---- */
   .img-marquee{background:var(--ink); overflow:hidden; padding:14px 0; border-bottom:1px solid rgba(217,182,90,.22);}
-  .img-marquee-track{display:flex; align-items:center; gap:28px; width:max-content; animation:imgscroll 34s linear infinite;}
-  .img-marquee-track img{height:78px; width:auto; border-radius:10px; flex-shrink:0; box-shadow:0 8px 18px -8px rgba(0,0,0,.5);}
-  .img-marquee-track img[alt$="logo"]{height:72px; width:72px; object-fit:cover; border-radius:50%; border:2px solid var(--gold);}
+  .img-marquee-track{display:flex; align-items:center; gap:28px; width:max-content; animation:imgscroll 12s linear infinite;}
+  .img-marquee-track img{height:104px; width:auto; max-width:220px; border-radius:10px; flex-shrink:0; box-shadow:0 8px 18px -8px rgba(0,0,0,.5); object-fit:contain; background:#fff;}
+  .img-marquee-track img[alt$="logo"]{height:80px; width:80px; object-fit:cover; border-radius:50%; border:2px solid var(--gold); background:none;}
   @keyframes imgscroll{from{transform:translateX(0);} to{transform:translateX(-50%);}}
-  @media (max-width:600px){ .img-marquee-track img{height:56px;} .img-marquee-track img[alt$="logo"]{height:52px; width:52px;} }
+  @media (max-width:600px){ .img-marquee-track img{height:74px;} .img-marquee-track img[alt$="logo"]{height:58px; width:58px;} }
 
   /* ---------------- Services ---------------- */
   .cat-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:34px;}
@@ -443,7 +443,7 @@
 <header>
   <nav class="nav wrap">
     <div class="brand">
-      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" class="mark logo-img">
+      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" class="mark logo-img" width="42" height="42" loading="eager" fetchpriority="high" decoding="async">
       <div class="name">
         <b>SHALOK KUMAR</b>
         <em class="hi">Jan Seva Kendra</em>
@@ -487,10 +487,18 @@
 <!-- ============ RUNNING IMAGE BANNER ============ -->
 <div class="img-marquee" aria-label="Our services and CSC partner banner">
   <div class="img-marquee-track">
-    <img src="banner-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra CSC services banner">
-    <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo">
-    <img src="banner-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra CSC services banner">
-    <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo">
+    <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" width="80" height="80" loading="eager" decoding="async">
+    <img src="banner-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra CSC services banner" width="220" height="104" loading="eager" decoding="async">
+    <img src="banner-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra centre banner photo" width="220" height="104" loading="eager" decoding="async">
+    <img src="services-poster-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster one" width="150" height="220" loading="eager" decoding="async">
+    <img src="services-poster-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster two" width="150" height="220" loading="lazy" decoding="async">
+    <img src="poe-ug-poster.jpg" alt="Power of Education UG poster" width="150" height="220" loading="lazy" decoding="async">
+    <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" width="80" height="80" loading="lazy" decoding="async">
+    <img src="banner-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra CSC services banner" width="220" height="104" loading="lazy" decoding="async">
+    <img src="banner-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra centre banner photo" width="220" height="104" loading="lazy" decoding="async">
+    <img src="services-poster-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster one" width="150" height="220" loading="lazy" decoding="async">
+    <img src="services-poster-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster two" width="150" height="220" loading="lazy" decoding="async">
+    <img src="poe-ug-poster.jpg" alt="Power of Education UG poster" width="150" height="220" loading="lazy" decoding="async">
   </div>
 </div>
 
@@ -523,7 +531,7 @@
         <div class="doc-behind"></div>
         <div class="doc-card">
           <div class="doc-top">
-            <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra" class="seal-logo">
+            <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra" class="seal-logo" width="52" height="52" loading="eager" decoding="async">
             <div class="doc-tag">Verified Assistance</div>
           </div>
           <div class="doc-lines"><i></i><i></i><i></i></div>
@@ -749,7 +757,7 @@
 <section class="section" id="about">
   <div class="wrap about-wrap">
     <div class="about-seal">
-      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" style="width:170px; height:170px; border-radius:50%; object-fit:cover; box-shadow:0 20px 40px -14px rgba(0,0,0,.5);">
+      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" style="width:170px; height:170px; border-radius:50%; object-fit:cover; box-shadow:0 20px 40px -14px rgba(0,0,0,.5);" width="170" height="170" loading="lazy" decoding="async">
     </div>
     <div class="about-copy">
       <span class="eyebrow">परिचय</span>
@@ -781,7 +789,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <div class="brand">
-          <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" class="mark logo-img">
+          <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" class="mark logo-img" width="42" height="42" loading="lazy" decoding="async">
           <div class="name">
             <b>SHALOK KUMAR</b>
             <em class="hi" style="color:var(--gold-light);">Jan Seva Kendra</em>
@@ -830,7 +838,7 @@
   <div class="popup">
     <div class="popup-head">
       <button class="popup-close" id="popupClose" aria-label="Close">✕</button>
-      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" style="width:44px; height:44px; border-radius:50%; object-fit:cover; margin-bottom:10px; border:2px solid var(--gold-light);">
+      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" style="width:44px; height:44px; border-radius:50%; object-fit:cover; margin-bottom:10px; border:2px solid var(--gold-light);" width="44" height="44" loading="lazy" decoding="async">
       <span class="eyebrow">महत्वपूर्ण सूचना</span>
       <h3 class="hi">🎓 UP Scholarship</h3>
     </div>
@@ -891,6 +899,36 @@
 
 <script>
 (function(){
+  /* ---- image reliability: if logo.png / banner-1.jpg fail to load
+     (wrong case, moved file, slow host), swap in a drawn placeholder
+     instead of a broken-image icon, so the page never looks broken ---- */
+  var FALLBACK_LOGO = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">' +
+    '<defs><radialGradient id="g" cx="35%" cy="30%">' +
+    '<stop offset="0%" stop-color="#e7c877"/><stop offset="55%" stop-color="#b9902e"/><stop offset="100%" stop-color="#8a6a1f"/>' +
+    '</radialGradient></defs>' +
+    '<circle cx="60" cy="60" r="58" fill="url(#g)"/>' +
+    '<circle cx="60" cy="60" r="46" fill="none" stroke="#0b0a08" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 5"/>' +
+    '<text x="60" y="72" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#0b0a08" text-anchor="middle">SK</text>' +
+    '</svg>'
+  );
+  var FALLBACK_BANNER = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220">' +
+    '<rect width="600" height="220" fill="#171308"/>' +
+    '<rect x="8" y="8" width="584" height="204" fill="none" stroke="#d9b65a" stroke-width="2"/>' +
+    '<text x="300" y="102" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#e7c877" text-anchor="middle">SHALOK KUMAR</text>' +
+    '<text x="300" y="140" font-family="Georgia,serif" font-size="22" fill="#faf6ec" text-anchor="middle">Jan Seva Kendra</text>' +
+    '</svg>'
+  );
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      if(this.dataset.fallbackApplied) return;
+      this.dataset.fallbackApplied = '1';
+      var isBanner = /banner|poster/i.test(this.alt) || /banner|poster/i.test(this.src);
+      this.src = isBanner ? FALLBACK_BANNER : FALLBACK_LOGO;
+    }, { once:true });
+  });
+
   var CONFIG = JSON.parse(document.getElementById('jsk-config').textContent);
 
   /* ---- apply contact details everywhere ---- */
