@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>SHALOK KUMAR Jan Seva Kendra | Digital &amp; Online Services</title>
+<meta name="description" content="SHALOK KUMAR Jan Seva Kendra — Online forms, UP Scholarship assistance, education services, printing, scanning, document services and other digital services.">
+<meta name="keywords" content="Jan Seva Kendra, CSC Services, UP Scholarship, Online Form, Scholarship Form, Printing, Scanning, Digital Services, Student Services">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b0a08;
+    --ink-soft:#17140f;
+    --paper:#faf6ec;
+    --paper-dim:#f1e9d5;
+    --paper-line:#e4d8b8;
+    --gold:#b9902e;
+    --gold-deep:#8a6a1f;
+    --gold-light:#e7c877;
+    --gold-foil:#d9b65a;
+    --green:#1e7d4d;
+    --green-dark:#12522f;
+    --green-glow:rgba(30,125,77,.18);
+    --white:#ffffff;
+    --muted:#948a72;
+    --shadow:0 20px 50px -20px rgba(11,10,8,.35);
+    --radius:18px;
+    --radius-sm:12px;
+    --serif:'Fraunces', 'Noto Sans Devanagari', serif;
+    --sans:'Outfit', 'Noto Sans Devanagari', sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  button{font-family:inherit; cursor:pointer; border:none;}
+  .hi{font-family:'Noto Sans Devanagari','Outfit',sans-serif;}
+  :focus-visible{outline:3px solid var(--green); outline-offset:3px;}
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+
+  .wrap{max-width:1180px; margin:0 auto; padding:0 20px;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:var(--sans); font-weight:600; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold-deep);
+  }
+  .eyebrow::before{content:''; width:22px; height:1px; background:var(--gold-deep);}
+  h1,h2,h3{font-family:var(--serif); font-weight:600; line-height:1.12; letter-spacing:-.01em;}
+  .section-head{max-width:640px; margin-bottom:44px;}
+  .section-head h2{font-size:clamp(1.7rem,4vw,2.5rem); margin-top:10px; color:var(--ink);}
+  .section-head p{margin-top:14px; color:#4a4436; font-size:1.02rem;}
+  .section{padding:88px 0;}
+  .section.tight{padding:64px 0;}
+  .section.dark{background:var(--ink); color:var(--paper);}
+  .section.dark .section-head p{color:#c9c2ab;}
+  .section.gold{background:linear-gradient(160deg,#171308 0%,#2a2110 55%,#171308 100%); color:var(--paper);}
+
+  /* ---------------- Seal / stamp motif (signature element) ---------------- */
+  .seal{
+    --sz:64px;
+    width:var(--sz); height:var(--sz); border-radius:50%;
+    display:grid; place-items:center; position:relative; flex-shrink:0;
+    background:
+      radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 55%, var(--gold-deep) 100%);
+    box-shadow:0 8px 18px -6px rgba(138,106,31,.55), inset 0 0 0 2px rgba(255,255,255,.25);
+  }
+  .seal::before{
+    content:'';
+    position:absolute; inset:6px; border-radius:50%;
+    border:1.5px dashed rgba(11,10,8,.35);
+  }
+  .seal span{
+    font-family:var(--serif); font-weight:700; color:var(--ink); font-size:1.05rem; z-index:1;
+  }
+  .seal.sm{--sz:40px;}
+  .seal.sm span{font-size:.8rem;}
+
+  /* ---------------- Header ---------------- */
+  header{
+    position:sticky; top:0; z-index:60;
+    background:rgba(11,10,8,.92); backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(217,182,90,.22);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 20px; color:var(--paper);}
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand .mark{
+    width:42px; height:42px; border-radius:10px;
+    background:linear-gradient(150deg, var(--gold-light), var(--gold-deep));
+    display:grid; place-items:center; font-family:var(--serif); font-weight:700; color:var(--ink); font-size:1.1rem;
+    box-shadow:0 6px 14px -6px rgba(217,182,90,.6);
+  }
+  .logo-img{object-fit:cover; padding:2px; background:var(--white);}
+  .brand .name{display:flex; flex-direction:column; line-height:1.15;}
+  .brand .name b{font-family:var(--serif); font-size:1.05rem; letter-spacing:.02em;}
+  .brand .name em{font-style:normal; font-size:.72rem; color:var(--gold-light); letter-spacing:.06em;}
+  .nav-links{display:flex; align-items:center; gap:28px;}
+  .nav-links a{font-size:.92rem; font-weight:500; color:#e9e2cc; transition:color .2s;}
+  .nav-links a:hover{color:var(--gold-light);}
+  .nav-cta{display:flex; align-items:center; gap:10px;}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:12px 22px; border-radius:999px; font-weight:600; font-size:.92rem;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:scale(.97);}
+  .btn-green{background:var(--green); color:#fff; box-shadow:0 10px 22px -8px var(--green-glow);}
+  .btn-green:hover{background:var(--green-dark); box-shadow:0 14px 26px -8px rgba(18,82,47,.45);}
+  .btn-gold{background:linear-gradient(150deg, var(--gold-light), var(--gold)); color:var(--ink);}
+  .btn-gold:hover{filter:brightness(1.06);}
+  .btn-ghost{background:transparent; border:1.5px solid rgba(233,226,204,.35); color:#e9e2cc;}
+  .btn-ghost:hover{border-color:var(--gold-light); color:var(--gold-light);}
+  .btn-ink{background:var(--ink); color:var(--paper);}
+  .btn-ink:hover{background:var(--ink-soft);}
+  .btn-sm{padding:9px 16px; font-size:.82rem;}
+  .icon-btn{
+    width:40px; height:40px; border-radius:50%; display:grid; place-items:center;
+    background:rgba(233,226,204,.1); color:var(--paper); border:1px solid rgba(233,226,204,.2);
+  }
+  .hamburger{display:none; background:none;}
+  .hamburger span{display:block; width:24px; height:2px; background:var(--paper); margin:5px 0; border-radius:2px; transition:.25s;}
+
+  .mobile-panel{
+    display:none; position:fixed; inset:0; z-index:70; background:rgba(11,10,8,.985);
+    padding:100px 28px 40px; color:var(--paper);
+  }
+  .mobile-panel.open{display:block;}
+  .mobile-panel a{display:block; font-family:var(--serif); font-size:1.5rem; padding:14px 0; border-bottom:1px solid rgba(233,226,204,.12);}
+  .mobile-panel .mp-cta{display:flex; gap:12px; margin-top:28px;}
+  .mobile-close{position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; background:rgba(233,226,204,.1); color:var(--paper); display:grid; place-items:center; font-size:1.3rem;}
+
+  /* ---------------- Hero ---------------- */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(217,182,90,.16), transparent 60%),
+      linear-gradient(180deg, var(--ink) 0%, var(--ink-soft) 100%);
+    color:var(--paper);
+    padding:76px 0 90px;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:''; position:absolute; right:-120px; top:-120px; width:420px; height:420px; border-radius:50%;
+    border:1px dashed rgba(217,182,90,.25);
+  }
+  .hero-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center;}
+  .hero-copy .eyebrow{color:var(--gold-light);}
+  .hero-copy .eyebrow::before{background:var(--gold-light);}
+  .hero-copy h1{font-size:clamp(2.1rem,5vw,3.4rem); margin:16px 0 6px; color:var(--white);}
+  .hero-copy .sub{font-size:1.15rem; color:var(--gold-light); font-family:var(--serif); font-weight:500; margin-bottom:14px;}
+  .hero-copy .desc{color:#cfc7ae; max-width:520px; font-size:1rem;}
+  .hero-actions{display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;}
+  .hero-badge{
+    margin-top:36px; display:inline-flex; gap:18px; align-items:center;
+    background:rgba(233,226,204,.06); border:1px solid rgba(217,182,90,.25);
+    padding:14px 20px; border-radius:16px; flex-wrap:wrap;
+  }
+  .hero-badge .hb-label{font-size:.72rem; text-transform:uppercase; letter-spacing:.1em; color:var(--gold-light); margin-bottom:4px;}
+  .hero-badge .hb-time{font-family:var(--serif); font-size:1.05rem; color:var(--white);}
+  .hero-badge .divider{width:1px; height:34px; background:rgba(233,226,204,.2);}
+
+  .hero-visual{position:relative; display:flex; justify-content:center;}
+  .doc-stack{position:relative; width:100%; max-width:340px;}
+  .doc-card{
+    background:var(--paper); border-radius:16px; padding:22px; box-shadow:var(--shadow);
+    position:relative; z-index:2;
+  }
+  .doc-card .doc-top{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:14px;}
+  .doc-card .doc-top .seal{--sz:52px;}
+  .seal-logo{width:52px; height:52px; border-radius:50%; object-fit:cover; box-shadow:0 8px 18px -6px rgba(138,106,31,.55), inset 0 0 0 2px rgba(255,255,255,.4);}
+  .doc-card .doc-top .doc-tag{font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; color:var(--green); font-weight:700; background:var(--green-glow); padding:5px 10px; border-radius:999px;}
+  .doc-lines{display:flex; flex-direction:column; gap:9px; margin:16px 0;}
+  .doc-lines i{display:block; height:8px; border-radius:5px; background:var(--paper-dim);}
+  .doc-lines i:nth-child(1){width:92%;}
+  .doc-lines i:nth-child(2){width:78%;}
+  .doc-lines i:nth-child(3){width:85%;}
+  .doc-card .doc-foot{display:flex; justify-content:space-between; align-items:center; margin-top:14px; padding-top:14px; border-top:1px dashed var(--paper-line);}
+  .doc-card .doc-foot span{font-family:var(--serif); font-size:.85rem; color:var(--gold-deep); font-weight:600;}
+  .doc-behind{
+    position:absolute; inset:18px -18px -18px 18px; z-index:1;
+    border:1.5px solid rgba(217,182,90,.35); border-radius:16px;
+  }
+
+  /* ---------------- Marquee / notice strip ---------------- */
+  .strip{background:var(--green); color:#fff; overflow:hidden; padding:11px 0;}
+  .strip-track{display:flex; gap:56px; white-space:nowrap; animation:scroll 26s linear infinite; width:max-content;}
+  .strip-track span{font-size:.88rem; font-weight:600; letter-spacing:.02em; display:inline-flex; align-items:center; gap:10px;}
+  @keyframes scroll{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+
+  /* ---- running image banner ---- */
+  .img-marquee{background:var(--ink); overflow:hidden; padding:14px 0; border-bottom:1px solid rgba(217,182,90,.22);}
+  .img-marquee-track{display:flex; align-items:center; gap:28px; width:max-content; animation:imgscroll 12s linear infinite;}
+  .img-marquee-track img{height:104px; width:auto; max-width:220px; border-radius:10px; flex-shrink:0; box-shadow:0 8px 18px -8px rgba(0,0,0,.5); object-fit:contain; background:#fff;}
+  .img-marquee-track img[alt$="logo"]{height:80px; width:80px; object-fit:cover; border-radius:50%; border:2px solid var(--gold); background:none;}
+  @keyframes imgscroll{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+  @media (max-width:600px){ .img-marquee-track img{height:74px;} .img-marquee-track img[alt$="logo"]{height:58px; width:58px;} }
+
+  /* ---------------- Services ---------------- */
+  .cat-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:34px;}
+  .cat-tab{
+    padding:10px 18px; border-radius:999px; border:1.5px solid var(--paper-line); background:var(--white);
+    font-size:.86rem; font-weight:600; color:#4a4436; transition:.2s;
+  }
+  .cat-tab.active, .cat-tab:hover{background:var(--ink); color:var(--paper); border-color:var(--ink);}
+  .services-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:22px;}
+  .svc-card{
+    background:var(--white); border:1px solid var(--paper-line); border-radius:var(--radius);
+    padding:26px; transition:transform .22s ease, box-shadow .22s ease;
+  }
+  .svc-card:hover{transform:translateY(-5px); box-shadow:var(--shadow);}
+  .svc-card .svc-icon{
+    width:52px; height:52px; border-radius:14px; display:grid; place-items:center; font-size:1.4rem;
+    background:linear-gradient(150deg, var(--paper-dim), var(--white)); margin-bottom:16px;
+    border:1px solid var(--paper-line);
+  }
+  .svc-card h3{font-size:1.15rem; margin-bottom:12px; color:var(--ink);}
+  .svc-card ul{display:flex; flex-direction:column; gap:8px;}
+  .svc-card li{font-size:.9rem; color:#4a4436; display:flex; gap:8px; align-items:flex-start;}
+  .svc-card li::before{content:'—'; color:var(--gold-deep); flex-shrink:0;}
+  .services-note{
+    margin-top:30px; padding:16px 20px; border-radius:var(--radius-sm); background:#fdf6e3;
+    border:1px solid var(--paper-line); font-size:.86rem; color:#5c5340; display:flex; gap:10px; align-items:flex-start;
+  }
+
+  /* ---------------- Featured Scholarship ---------------- */
+  .feature{
+    display:grid; grid-template-columns:1fr 1fr; gap:0; border-radius:24px; overflow:hidden;
+    box-shadow:var(--shadow); border:1px solid rgba(217,182,90,.3);
+  }
+  .feature-visual{
+    background:linear-gradient(155deg,#1a1509,#3a2c11); position:relative; padding:40px;
+    display:flex; align-items:center; justify-content:center; min-height:280px;
+  }
+  .feature-visual .ring{width:180px; height:180px; border-radius:50%; border:1.5px dashed rgba(217,182,90,.4); display:grid; place-items:center;}
+  .feature-visual .ring2{width:130px; height:130px; border-radius:50%; background:radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 55%, var(--gold-deep) 100%); display:grid; place-items:center; box-shadow:0 20px 40px -14px rgba(0,0,0,.5);}
+  .feature-visual .ring2 span{font-family:var(--serif); font-weight:700; color:var(--ink); font-size:2.1rem;}
+  .feature-copy{background:var(--white); padding:44px; display:flex; flex-direction:column; justify-content:center;}
+  .feature-copy .eyebrow{color:var(--green); }
+  .feature-copy .eyebrow::before{background:var(--green);}
+  .feature-copy h2{font-size:1.9rem; margin:12px 0 14px;}
+  .feature-copy p{color:#4a4436; margin-bottom:18px;}
+  .feature-list{display:grid; gap:10px; margin-bottom:24px;}
+  .feature-list li{display:flex; gap:10px; align-items:center; font-size:.94rem; font-weight:500; color:var(--ink);}
+  .feature-list li .tick{width:22px; height:22px; border-radius:50%; background:var(--green-glow); color:var(--green); display:grid; place-items:center; font-size:.75rem; flex-shrink:0;}
+
+  /* ---------------- Why choose us ---------------- */
+  .why-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:2px; background:var(--paper-line); border:1px solid var(--paper-line); border-radius:var(--radius); overflow:hidden;}
+  .why-card{background:var(--white); padding:30px 26px;}
+  .why-card .seal.sm{margin-bottom:14px;}
+  .why-card h3{font-size:1.05rem; margin-bottom:8px; font-family:var(--serif);}
+  .why-card p{font-size:.88rem; color:#4a4436;}
+
+  /* ---------------- How it works ---------------- */
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:0; position:relative;}
+  .step{padding:0 26px; position:relative;}
+  .step:not(:last-child)::after{
+    content:''; position:absolute; top:32px; right:-6px; width:44%; height:1.5px;
+    background:repeating-linear-gradient(90deg, var(--gold) 0 8px, transparent 8px 14px);
+    display:none;
+  }
+  .step .seal{margin-bottom:18px;}
+  .step h3{font-family:var(--serif); font-size:1.15rem; margin-bottom:8px;}
+  .step p{color:#c9c2ab; font-size:.92rem;}
+
+  /* ---------------- Working hours ---------------- */
+  .hours-grid{display:grid; grid-template-columns:1fr 1fr; gap:22px; max-width:640px;}
+  .hour-card{
+    background:var(--white); border:1px solid var(--paper-line); border-radius:var(--radius);
+    padding:30px 26px; text-align:center; position:relative;
+  }
+  .hour-card .tag{font-size:.72rem; text-transform:uppercase; letter-spacing:.1em; color:var(--gold-deep); font-weight:700; margin-bottom:10px;}
+  .hour-card .time{font-family:var(--serif); font-size:1.7rem; color:var(--ink);}
+  .hour-note{
+    max-width:640px; margin-top:22px; padding:16px 20px; border-radius:var(--radius-sm);
+    background:#eef7f1; border:1px solid #cfe8da; font-size:.88rem; color:#1e5c3d; display:flex; gap:10px;
+  }
+
+  /* ---------------- Location ---------------- */
+  .loc-grid{display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:stretch;}
+  .loc-card{
+    background:var(--white); border:1px solid var(--paper-line); border-radius:var(--radius);
+    padding:32px; display:flex; flex-direction:column; justify-content:center; gap:18px;
+  }
+  .loc-card .addr{font-size:1.05rem; color:var(--ink); font-family:var(--serif);}
+  .loc-map{border-radius:var(--radius); overflow:hidden; border:1px solid var(--paper-line); min-height:280px;}
+  .loc-map iframe{width:100%; height:100%; min-height:280px; border:0;}
+
+  /* ---------------- Contact ---------------- */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px;}
+  .contact-info{display:flex; flex-direction:column; gap:16px;}
+  .info-row{
+    display:flex; gap:14px; align-items:flex-start; background:var(--white); border:1px solid var(--paper-line);
+    padding:18px 20px; border-radius:var(--radius-sm);
+  }
+  .info-row .ic{width:42px; height:42px; border-radius:10px; background:var(--paper-dim); display:grid; place-items:center; flex-shrink:0; font-size:1.1rem;}
+  .info-row b{display:block; font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:3px;}
+  .info-row div span{font-family:var(--serif); font-size:1.02rem;}
+  .contact-cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;}
+
+  .form-card{background:var(--white); border:1px solid var(--paper-line); border-radius:var(--radius); padding:30px;}
+  .form-row{display:flex; flex-direction:column; gap:6px; margin-bottom:16px;}
+  .form-row label{font-size:.82rem; font-weight:600; color:#4a4436;}
+  .form-row input, .form-row select, .form-row textarea{
+    padding:12px 14px; border-radius:10px; border:1.5px solid var(--paper-line); background:var(--paper);
+    font-family:inherit; font-size:.94rem; color:var(--ink); transition:border-color .2s;
+  }
+  .form-row input:focus, .form-row select:focus, .form-row textarea:focus{border-color:var(--green); background:#fff;}
+  .form-note{font-size:.78rem; color:var(--muted); margin-top:10px;}
+
+  /* ---------------- Notices ---------------- */
+  .notice-list{display:flex; flex-direction:column; gap:14px;}
+  .notice-item{
+    display:flex; gap:16px; align-items:flex-start; background:var(--white); border:1px solid var(--paper-line);
+    border-left:4px solid var(--green); border-radius:var(--radius-sm); padding:18px 20px;
+  }
+  .notice-item .n-date{font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; white-space:nowrap; min-width:64px;}
+  .notice-item p{font-size:.94rem; color:var(--ink);}
+  .notice-item .n-badge{
+    font-size:.65rem; font-weight:700; background:var(--green); color:#fff; padding:3px 9px; border-radius:999px;
+    text-transform:uppercase; letter-spacing:.05em; margin-left:auto; white-space:nowrap;
+  }
+
+  /* ---------------- About ---------------- */
+  .about-wrap{display:grid; grid-template-columns:.9fr 1.1fr; gap:44px; align-items:center;}
+  .about-seal{
+    aspect-ratio:1; border-radius:24px;
+    background:linear-gradient(155deg,#1a1509,#3a2c11);
+    display:grid; place-items:center; position:relative;
+  }
+  .about-seal .seal{--sz:150px;}
+  .about-seal .seal span{font-size:2.6rem;}
+  .about-copy p{color:#4a4436; margin-bottom:16px; font-size:1.02rem;}
+  .about-stats{display:flex; gap:28px; margin-top:24px; flex-wrap:wrap;}
+  .about-stats div b{display:block; font-family:var(--serif); font-size:1.6rem; color:var(--gold-deep);}
+  .about-stats div span{font-size:.8rem; color:var(--muted);}
+
+  /* ---------------- FAQ ---------------- */
+  .faq-list{display:flex; flex-direction:column; gap:12px; max-width:760px;}
+  .faq-item{background:var(--white); border:1px solid var(--paper-line); border-radius:var(--radius-sm); overflow:hidden;}
+  .faq-q{
+    width:100%; display:flex; justify-content:space-between; align-items:center; gap:14px;
+    padding:18px 22px; text-align:left; background:none; font-weight:600; font-size:.98rem; color:var(--ink);
+  }
+  .faq-q .plus{width:26px; height:26px; border-radius:50%; background:var(--paper-dim); display:grid; place-items:center; flex-shrink:0; transition:transform .25s;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg); background:var(--green); color:#fff;}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-a p{padding:0 22px 20px; color:#4a4436; font-size:.92rem;}
+  .faq-item.open .faq-a{max-height:200px;}
+
+  /* ---------------- Footer ---------------- */
+  footer{background:var(--ink); color:#c9c2ab; padding:60px 0 26px;}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; padding-bottom:36px; border-bottom:1px solid rgba(233,226,204,.12);}
+  .foot-brand .brand{margin-bottom:14px;}
+  .foot-brand p{font-size:.9rem; max-width:280px; color:#a89f84;}
+  .foot-col h4{font-family:var(--serif); font-size:1rem; color:var(--gold-light); margin-bottom:16px;}
+  .foot-col a{display:block; font-size:.88rem; padding:6px 0; color:#c9c2ab; transition:color .2s;}
+  .foot-col a:hover{color:var(--gold-light);}
+  .foot-social{display:flex; gap:10px; margin-top:16px;}
+  .foot-bottom{padding-top:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:.8rem; color:#8a8168;}
+
+  /* ---------------- Floating buttons ---------------- */
+  .float-stack{position:fixed; right:18px; bottom:20px; display:flex; flex-direction:column; gap:12px; z-index:50;}
+  .fab{
+    width:52px; height:52px; border-radius:50%; display:grid; place-items:center; font-size:1.3rem;
+    box-shadow:0 10px 24px -8px rgba(0,0,0,.4); transition:transform .2s;
+  }
+  .fab:hover{transform:scale(1.08);}
+  .fab-wa{background:var(--green); color:#fff;}
+  .fab-call{background:var(--ink); color:var(--gold-light); border:1.5px solid var(--gold);}
+  .fab-top{background:var(--white); color:var(--ink); border:1.5px solid var(--paper-line); opacity:0; pointer-events:none; transform:translateY(10px);}
+  .fab-top.show{opacity:1; pointer-events:auto; transform:translateY(0);}
+
+  /* ---------------- Popup ---------------- */
+  .overlay{
+    position:fixed; inset:0; background:rgba(11,10,8,.72); backdrop-filter:blur(4px);
+    display:flex; align-items:center; justify-content:center; z-index:100; padding:20px;
+    opacity:0; pointer-events:none; transition:opacity .25s ease;
+  }
+  .overlay.show{opacity:1; pointer-events:auto;}
+  .popup{
+    background:var(--paper); border-radius:22px; max-width:420px; width:100%; overflow:hidden;
+    box-shadow:0 40px 80px -20px rgba(0,0,0,.5); transform:scale(.94) translateY(10px); transition:transform .3s ease;
+    border:1px solid rgba(217,182,90,.4);
+  }
+  .overlay.show .popup{transform:scale(1) translateY(0);}
+  .popup-head{
+    background:linear-gradient(150deg,#1a1509,#3a2c11); padding:26px 26px 22px; position:relative; color:var(--paper);
+  }
+  .popup-close{position:absolute; top:14px; right:14px; width:32px; height:32px; border-radius:50%; background:rgba(233,226,204,.12); color:var(--paper); display:grid; place-items:center;}
+  .popup-head .eyebrow{color:var(--gold-light);}
+  .popup-head .eyebrow::before{background:var(--gold-light);}
+  .popup-head h3{font-size:1.3rem; margin-top:8px; color:#fff;}
+  .popup-body{padding:22px 26px 26px;}
+  .popup-body p{font-size:.92rem; color:#4a4436; margin-bottom:14px;}
+  .popup-time{display:flex; gap:14px; margin-bottom:18px;}
+  .popup-time div{flex:1; background:var(--white); border:1px solid var(--paper-line); border-radius:12px; padding:12px; text-align:center;}
+  .popup-time div b{display:block; font-family:var(--serif); font-size:.92rem; color:var(--ink);}
+  .popup-time div span{font-size:.68rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em;}
+  .popup-actions{display:flex; flex-direction:column; gap:10px;}
+
+  /* ---------------- Responsive ---------------- */
+  @media (max-width:980px){
+    .hero-grid, .feature, .about-wrap, .loc-grid, .contact-grid{grid-template-columns:1fr;}
+    .feature-visual{min-height:220px;}
+    .steps{grid-template-columns:1fr; gap:36px;}
+    .why-grid{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:760px){
+    .nav-links, .nav-cta .btn-ghost{display:none;}
+    .hamburger{display:block;}
+    .hero{padding:48px 0 60px;}
+    .section{padding:60px 0;}
+    .hours-grid{grid-template-columns:1fr 1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr; gap:30px;}
+    .doc-stack{max-width:280px;}
+  }
+  @media (max-width:520px){
+    .hero-badge{flex-direction:column; align-items:flex-start; gap:12px;}
+    .hero-badge .divider{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ CONFIG-DRIVEN CONTENT LIVES IN <script id="jsk-config"> AT THE BOTTOM ============ -->
+
+<!-- ============ HEADER ============ -->
+<header>
+  <nav class="nav wrap">
+    <div class="brand">
+      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" class="mark logo-img" width="42" height="42" loading="eager" fetchpriority="high" decoding="async">
+      <div class="name">
+        <b>SHALOK KUMAR</b>
+        <em class="hi">Jan Seva Kendra</em>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#register">Register</a>
+      <a href="#about">About</a>
+      <a href="#hours">Working&nbsp;Hours</a>
+      <a href="#notices">Notices</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="mailto:shalokkumarjsk@gmail.com" id="navMail" class="btn btn-green btn-sm">✉️ Email Us</a>
+      <button class="hamburger" id="hamBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+  <a href="#home" class="mnav">Home</a>
+  <a href="#services" class="mnav">Services</a>
+  <a href="#register" class="mnav">Register</a>
+  <a href="#about" class="mnav">About</a>
+  <a href="#hours" class="mnav">Working Hours</a>
+  <a href="#notices" class="mnav">Notices</a>
+  <a href="#contact" class="mnav">Contact</a>
+  <div class="mp-cta">
+    <a href="mailto:shalokkumarjsk@gmail.com" class="btn btn-green">✉️ Email Us</a>
+  </div>
+</div>
+
+<!-- ============ NOTICE STRIP ============ -->
+<div class="strip">
+  <div class="strip-track" id="stripTrack"></div>
+</div>
+
+<!-- ============ RUNNING IMAGE BANNER ============ -->
+<div class="img-marquee" aria-label="Our services and CSC partner banner">
+  <div class="img-marquee-track">
+    <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" width="80" height="80" loading="eager" decoding="async">
+    <img src="banner-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra CSC services banner" width="220" height="104" loading="eager" decoding="async">
+    <img src="banner-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra centre banner photo" width="220" height="104" loading="eager" decoding="async">
+    <img src="services-poster-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster one" width="150" height="220" loading="eager" decoding="async">
+    <img src="services-poster-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster two" width="150" height="220" loading="lazy" decoding="async">
+    <img src="poe-ug-poster.jpg" alt="Power of Education UG poster" width="150" height="220" loading="lazy" decoding="async">
+    <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" width="80" height="80" loading="lazy" decoding="async">
+    <img src="banner-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra CSC services banner" width="220" height="104" loading="lazy" decoding="async">
+    <img src="banner-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra centre banner photo" width="220" height="104" loading="lazy" decoding="async">
+    <img src="services-poster-1.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster one" width="150" height="220" loading="lazy" decoding="async">
+    <img src="services-poster-2.jpg" alt="SHALOK KUMAR Jan Seva Kendra services poster two" width="150" height="220" loading="lazy" decoding="async">
+    <img src="poe-ug-poster.jpg" alt="Power of Education UG poster" width="150" height="220" loading="lazy" decoding="async">
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">भरोसेमंद डिजिटल सेवा केंद्र</span>
+      <h1>SHALOK KUMAR<br>Jan Seva Kendra</h1>
+      <p class="sub hi">आपकी सभी डिजिटल, ऑनलाइन एवं जन सेवा संबंधी आवश्यकताओं का विश्वसनीय केंद्र</p>
+      <p class="desc hi">सरकारी एवं ऑनलाइन फॉर्म, छात्रवृत्ति, शिक्षा संबंधी सेवाएं, प्रिंटिंग, स्कैनिंग, दस्तावेज़ एवं अन्य डिजिटल सेवाओं में सहायता।</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-gold">हमारी सेवाएं देखें →</a>
+        <a href="#contact" class="btn btn-ghost">✉️ संपर्क करें</a>
+      </div>
+      <div class="hero-badge">
+        <div>
+          <div class="hb-label">आज के सेवा समय</div>
+          <div class="hb-time">🌅 <span id="hbMorning">7:00 – 8:00 AM</span></div>
+        </div>
+        <div class="divider"></div>
+        <div>
+          <div class="hb-label">शाम</div>
+          <div class="hb-time">🌆 <span id="hbEvening">5:00 – 8:00 PM</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="doc-stack">
+        <div class="doc-behind"></div>
+        <div class="doc-card">
+          <div class="doc-top">
+            <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra" class="seal-logo" width="52" height="52" loading="eager" decoding="async">
+            <div class="doc-tag">Verified Assistance</div>
+          </div>
+          <div class="doc-lines"><i></i><i></i><i></i></div>
+          <div class="doc-foot">
+            <span>CSC ID: <span id="docCscId">441225430011</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">सेवाएं</span>
+      <h2 class="hi">हमारी सेवाएं</h2>
+      <p class="hi">एक ही स्थान पर अनेक डिजिटल एवं ऑनलाइन सेवाएं — पारदर्शी शुल्क, स्पष्ट प्रक्रिया।</p>
+    </div>
+
+    <div class="services-grid" id="servicesGrid"></div>
+
+    <div class="services-note">
+      <span>ⓘ</span>
+      <span class="hi">हम केवल वही सेवाएं प्रदान करते हैं जो वास्तव में हमारे केंद्र पर उपलब्ध हैं। SHALOK KUMAR Jan Seva Kendra किसी भी सरकारी विभाग का आधिकारिक कार्यालय नहीं है — हम आवेदन एवं दस्तावेज़ीकरण में केवल सहायता प्रदान करते हैं।</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ONLINE REGISTRATION ============ -->
+<section class="section" id="register" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">पंजीकरण</span>
+      <h2 class="hi">📝 Online Service Registration</h2>
+      <p class="hi">किसी भी सेवा के लिए अपॉइंटमेंट बुक करने हेतु नीचे दिया गया फॉर्म भरें — हम आपसे ईमेल के माध्यम से संपर्क करेंगे।</p>
+    </div>
+    <div style="max-width:760px; margin:0 auto; background:var(--white); border:1px solid var(--paper-line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScq1o4Ky1fakcKGDPDpp03S3im7nBAvpH9rKQcUadj2_I5mIw/viewform?embedded=true" style="width:100%; height:1400px; border:none; display:block;" loading="lazy">Loading…</iframe>
+    </div>
+    <p class="hi" style="text-align:center; margin-top:16px; font-size:.86rem; color:var(--muted);">
+      फॉर्म लोड नहीं हो रहा? <a href="https://docs.google.com/forms/d/e/1FAIpQLScq1o4Ky1fakcKGDPDpp03S3im7nBAvpH9rKQcUadj2_I5mIw/viewform" target="_blank" rel="noopener" style="color:var(--gold-deep); font-weight:600; text-decoration:underline;">इसे सीधे यहाँ खोलें</a>
+    </p>
+  </div>
+</section>
+
+<!-- ============ CONSENT FORM ============ -->
+<section class="section tight" id="consent">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">सहमति</span>
+      <h2 class="hi">🖋️ Consent Form</h2>
+    </div>
+    <div style="max-width:700px; background:var(--white); border:1px solid var(--paper-line); border-left:4px solid var(--green); border-radius:var(--radius); padding:30px 32px; box-shadow:var(--shadow);">
+      <h3 class="hi" style="font-size:1.1rem; margin-bottom:12px; color:var(--ink);">सेवा एवं डेटा सहमति</h3>
+      <p class="hi" style="color:#4a4436; font-size:.92rem; line-height:1.7; margin-bottom:14px;">एक Common Service Centre होने के नाते, हम आपकी सेवा को पूरा करने के लिए आवश्यक व्यक्तिगत जानकारी (आधार, दस्तावेज़ आदि) एकत्र करते हैं। कृपया अपनी अपॉइंटमेंट से पहले हमारा consent form देखें और स्वीकार करें।</p>
+      <p class="hi" style="color:#4a4436; font-size:.92rem; line-height:1.7; margin-bottom:20px;">पंजीकरण करके, आप पुष्टि करते हैं कि दी गई जानकारी सही है और इसे केवल संबंधित सरकारी विभाग/पोर्टल के साथ आपके आवेदन को संसाधित करने हेतु साझा किया जा सकता है।</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="https://drive.google.com/file/d/1ZSrfnGKbhdV0I0Vrqo2SHtqW4WUBEGbc/view" target="_blank" rel="noopener" class="btn btn-gold">📄 Consent Form देखें / Download करें</a>
+        <a href="#register" class="btn btn-ink">Registration पर जाएं →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED: UP SCHOLARSHIP ============ -->
+<section class="section tight">
+  <div class="wrap">
+    <div class="feature">
+      <div class="feature-visual">
+        <div class="ring"><div class="ring2"><span>🎓</span></div></div>
+      </div>
+      <div class="feature-copy">
+        <span class="eyebrow">फ़ीचर्ड सेवा</span>
+        <h2 class="hi">UP Scholarship</h2>
+        <p class="hi">UP Scholarship के लिए CD भरने का कार्य SHALOK KUMAR Jan Seva Kendra पर किया जाता है।</p>
+        <ul class="feature-list">
+          <li><span class="tick">✓</span> Online Form Assistance</li>
+          <li><span class="tick">✓</span> Document Upload Assistance</li>
+          <li><span class="tick">✓</span> Scholarship Application Assistance</li>
+          <li><span class="tick">✓</span> CD Filling Assistance</li>
+        </ul>
+        <a href="#register" class="btn btn-green" style="align-self:flex-start;">📝 Scholarship के लिए Register करें</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">क्यों हम</span>
+      <h2 class="hi">हमें क्यों चुनें?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="seal sm"><span>✓</span></div><h3 class="hi">भरोसेमंद सेवा</h3><p class="hi">ग्राहकों को सरल और स्पष्ट सेवा सहायता।</p></div>
+      <div class="why-card"><div class="seal sm"><span>⌘</span></div><h3 class="hi">एक ही स्थान पर कई सेवाएं</h3><p class="hi">विभिन्न ऑनलाइन और डिजिटल कार्यों की सुविधा।</p></div>
+      <div class="why-card"><div class="seal sm"><span>⚡</span></div><h3 class="hi">तेज़ सेवा</h3><p class="hi">अनावश्यक देरी से बचने के लिए व्यवस्थित प्रक्रिया।</p></div>
+      <div class="why-card"><div class="seal sm"><span>₹</span></div><h3 class="hi">उचित शुल्क</h3><p class="hi">सेवा के अनुसार स्पष्ट एवं उचित शुल्क।</p></div>
+      <div class="why-card"><div class="seal sm"><span>🎓</span></div><h3 class="hi">छात्र सहायता</h3><p class="hi">Admission, Scholarship और Education-related online work में सहायता।</p></div>
+      <div class="why-card"><div class="seal sm"><span>📍</span></div><h3 class="hi">स्थानीय सुविधा</h3><p class="hi">स्थानीय ग्राहकों के लिए आसान और सुविधाजनक सेवा।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section dark">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--gold-light);">प्रक्रिया</span>
+      <h2 class="hi" style="color:#fff;">कार्य कैसे होता है</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="seal"><span>01</span></div>
+        <h3 class="hi">सेवा चुनें</h3>
+        <p class="hi">अपनी आवश्यक सेवा के बारे में जानकारी प्राप्त करें।</p>
+      </div>
+      <div class="step">
+        <div class="seal"><span>02</span></div>
+        <h3 class="hi">आवश्यक दस्तावेज़ दें</h3>
+        <p class="hi">सेवा के अनुसार आवश्यक documents उपलब्ध कराएं।</p>
+      </div>
+      <div class="step">
+        <div class="seal"><span>03</span></div>
+        <h3 class="hi">आवेदन/कार्य पूरा करें</h3>
+        <p class="hi">ऑनलाइन प्रक्रिया पूरी करें और आवश्यक confirmation/receipt प्राप्त करें।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORKING HOURS ============ -->
+<section class="section" id="hours">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">समय</span>
+      <h2 class="hi">🕐 हमारे सेवा समय</h2>
+    </div>
+    <div class="hours-grid">
+      <div class="hour-card">
+        <div class="tag">सुबह</div>
+        <div class="time" id="hoursMorning">7:00 AM – 8:00 AM</div>
+      </div>
+      <div class="hour-card">
+        <div class="tag">शाम</div>
+        <div class="time" id="hoursEvening">5:00 PM – 8:00 PM</div>
+      </div>
+    </div>
+    <div class="hour-note">
+      <span>ⓘ</span>
+      <span class="hi">विशेष कार्य या किसी जरूरी सेवा के लिए आने से पहले संपर्क करके उपलब्धता की पुष्टि करें।</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOTICES ============ -->
+<section class="section" id="notices" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">सूचनाएं</span>
+      <h2 class="hi">📢 सूचनाएं / Announcements</h2>
+    </div>
+    <div class="notice-list" id="noticeList"></div>
+  </div>
+</section>
+
+<!-- ============ LOCATION ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">स्थान</span>
+      <h2 class="hi">📍 हमारा स्थान</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card">
+        <div class="seal"><span>SK</span></div>
+        <div>
+          <div class="addr" id="locName">SHALOK KUMAR Jan Seva Kendra</div>
+          <p class="hi" id="locAddr" style="color:#4a4436; margin-top:8px;">आपका पूरा पता यहाँ जोड़ें</p>
+        </div>
+        <div class="contact-cta-row">
+          <a href="#" id="locMapsBtn" target="_blank" rel="noopener" class="btn btn-gold btn-sm">📍 Google Maps पर स्थान देखें</a>
+          <a href="#" id="locDirBtn" target="_blank" rel="noopener" class="btn btn-ink btn-sm">🚗 Get Directions</a>
+        </div>
+      </div>
+      <div class="loc-map">
+        <iframe id="locFrame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Shalok+Kumar+Jan+Seva+Kendra,+Saharanpur+Rd+Behat,+Kolki+Ranghad,+Uttar+Pradesh+247001&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">संपर्क</span>
+      <h2 class="hi">✉️ संपर्क करें</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-row">
+          <div class="ic">✉️</div>
+          <div><b>Email</b><span id="cEmail">shalokkumarjsk@gmail.com</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📍</div>
+          <div><b>Address</b><span id="cAddr" class="hi">आपका पूरा पता यहाँ जोड़ें</span></div>
+        </div>
+        <div class="contact-cta-row">
+          <a href="mailto:shalokkumarjsk@gmail.com" id="cMailBtn" class="btn btn-green">Email Us</a>
+          <a href="#" id="cDirBtn" target="_blank" rel="noopener" class="btn btn-ink">Get Directions</a>
+        </div>
+        <p class="hi" id="cNote" style="font-size:.82rem; color:var(--muted); margin-top:2px;">ईमेल के माध्यम से संपर्क करें — हम जल्द से जल्द उत्तर देने का प्रयास करते हैं।</p>
+      </div>
+      <div class="form-card">
+        <form id="contactForm">
+          <div class="form-row">
+            <label class="hi">नाम / Name</label>
+            <input type="text" name="name" required placeholder="अपना नाम लिखें">
+          </div>
+          <div class="form-row">
+            <label class="hi">आवश्यक सेवा / Service Required</label>
+            <select name="service">
+              <option>UP Scholarship</option>
+              <option>Government Form Assistance</option>
+              <option>Online Digital Service</option>
+              <option>Printing / Photocopy / Scanning</option>
+              <option>Bill Payment / Recharge</option>
+              <option>अन्य / Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label class="hi">संदेश / Message</label>
+            <textarea name="message" rows="3" placeholder="अपनी आवश्यकता बताएं"></textarea>
+          </div>
+          <button type="submit" class="btn btn-green" style="width:100%;">Submit</button>
+          <p class="form-note hi">Submit करने पर आपका ईमेल क्लाइंट खुलेगा — संदेश भेजते ही यह हम तक पहुंच जाएगा।</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-wrap">
+    <div class="about-seal">
+      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" style="width:170px; height:170px; border-radius:50%; object-fit:cover; box-shadow:0 20px 40px -14px rgba(0,0,0,.5);" width="170" height="170" loading="lazy" decoding="async">
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow">परिचय</span>
+      <h2 class="hi" style="font-size:clamp(1.6rem,3.5vw,2.2rem); margin:12px 0 16px;">हमारे बारे में</h2>
+      <p class="hi">SHALOK KUMAR Jan Seva Kendra एक स्थानीय डिजिटल सेवा केंद्र है, जहां नागरिकों, विद्यार्थियों और ग्राहकों को विभिन्न ऑनलाइन, डिजिटल, शिक्षा एवं दस्तावेज़ संबंधी सेवाओं में सहायता प्रदान की जाती है।</p>
+      <div class="about-stats">
+        <div><b>2</b><span class="hi">सेवा शिफ्ट प्रतिदिन</span></div>
+        <div><b>20+</b><span class="hi">सेवाएं उपलब्ध</span></div>
+        <div><b>100%</b><span class="hi">पारदर्शी शुल्क</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">सामान्य प्रश्न</span>
+      <h2 class="hi">FAQ</h2>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" class="mark logo-img" width="42" height="42" loading="lazy" decoding="async">
+          <div class="name">
+            <b>SHALOK KUMAR</b>
+            <em class="hi" style="color:var(--gold-light);">Jan Seva Kendra</em>
+          </div>
+        </div>
+        <p class="hi">आपकी डिजिटल सेवाओं का विश्वसनीय केंद्र</p>
+        <p style="font-size:.76rem; color:#8a8168; margin-top:8px;">CSC ID: <span id="footCscId">441225430011</span></p>
+        <div class="foot-social">
+          <a href="mailto:shalokkumarjsk@gmail.com" class="icon-btn">✉️</a>
+          <a href="#" id="footLocIcon" target="_blank" rel="noopener" class="icon-btn">📍</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#notices">Notices</a>
+        <a href="#hours">Working Hours</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:shalokkumarjsk@gmail.com">✉️ Email</a>
+        <a href="#" id="footDirLink" target="_blank" rel="noopener">📍 Location</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SHALOK KUMAR Jan Seva Kendra. All Rights Reserved.</span>
+      <span class="hi">Government portal से यह केंद्र स्वतंत्र है — केवल सहायता सेवा प्रदान करता है।</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING BUTTONS ============ -->
+<div class="float-stack">
+  <a href="#" id="fabTop" class="fab fab-top" aria-label="Back to top">⬆️</a>
+  <a href="mailto:shalokkumarjsk@gmail.com" id="fabMail" class="fab fab-wa" aria-label="Email us">✉️</a>
+</div>
+
+<!-- ============ NOTICE POPUP ============ -->
+<div class="overlay" id="overlay">
+  <div class="popup">
+    <div class="popup-head">
+      <button class="popup-close" id="popupClose" aria-label="Close">✕</button>
+      <img src="logo.png" alt="SHALOK KUMAR Jan Seva Kendra logo" style="width:44px; height:44px; border-radius:50%; object-fit:cover; margin-bottom:10px; border:2px solid var(--gold-light);" width="44" height="44" loading="lazy" decoding="async">
+      <span class="eyebrow">महत्वपूर्ण सूचना</span>
+      <h3 class="hi">🎓 UP Scholarship</h3>
+    </div>
+    <div class="popup-body">
+      <p class="hi">UP Scholarship के लिए CD भरने का कार्य <b>SHALOK KUMAR Jan Seva Kendra</b> पर किया जाता है।</p>
+      <p class="hi" style="margin-bottom:0;">📍 स्थान: SHALOK KUMAR Jan Seva Kendra</p>
+      <div class="popup-time">
+        <div><b id="popMorning">7–8 AM</b><span>सुबह</span></div>
+        <div><b id="popEvening">5–8 PM</b><span>शाम</span></div>
+      </div>
+      <div class="popup-actions">
+        <a href="#" id="popLocBtn" target="_blank" rel="noopener" class="btn btn-gold">📍 Location देखें</a>
+        <a href="mailto:shalokkumarjsk@gmail.com" id="popContactBtn" class="btn btn-green">✉️ संपर्क करें</a>
+        <button id="popupCloseBtn" class="btn btn-ghost" style="border-color:var(--paper-line); color:#4a4436;">✕ बंद करें</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================================
+     ADMIN CONFIG
+     Edit everything here — phone numbers, address, hours, services,
+     notices, FAQs, map link. The page rebuilds itself from this object,
+     no HTML editing required for day-to-day updates.
+     ===================================================================== -->
+<script id="jsk-config" type="application/json">
+{
+  "email": "shalokkumarjsk@gmail.com",
+  "contactNote": "ईमेल के माध्यम से संपर्क करें — हम जल्द से जल्द उत्तर देने का प्रयास करते हैं।",
+  "cscId": "441225430011",
+  "address": "Village and Post Nagrajpur, Behat Road, Saharanpur – 247001, Uttar Pradesh",
+  "mapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJWVBwRgDDDjkRXax7ky8qI_c",
+  "mapsEmbedUrl": "https://www.google.com/maps?q=Shalok+Kumar+Jan+Seva+Kendra,+Saharanpur+Rd+Behat,+Kolki+Ranghad,+Uttar+Pradesh+247001&output=embed",
+  "hours": { "morning": "7:00 AM – 8:00 AM", "evening": "5:00 PM – 8:00 PM" },
+  "notices": [
+    { "date": "18 Aug", "text": "UP Scholarship के लिए CD भरने का कार्य SHALOK KUMAR Jan Seva Kendra पर किया जाता है।", "isNew": true },
+    { "date": "18 Aug", "text": "अब UP Police Verification सेवा भी उपलब्ध है — चरित्र सत्यापन हेतु सहायता के लिए संपर्क करें।", "isNew": true },
+    { "date": "10 Aug", "text": "सुबह और शाम दोनों शिफ्ट में स्कॉलरशिप संबंधी सहायता उपलब्ध है।", "isNew": false }
+  ],
+  "services": [
+    { "icon": "🆕", "title": "नई सेवाएं (New Services)", "items": ["जीवन प्रमाण पत्र (Jeevan Praman Patra)", "Airtel Payment Bank – BC Point", "नया बैंक खाता खोलना (New Account Open)", "Minor बैंक खाता खोलना (Minor Account Open)"] },
+    { "icon": "📜", "title": "प्रमाण पत्र सेवाएं", "items": ["जाति प्रमाण पत्र (हिंदी)", "जाति प्रमाण पत्र (अंग्रेज़ी)", "आय प्रमाण पत्र", "निवास प्रमाण पत्र", "चरित्र प्रमाण पत्र", "पहचान पत्र", "UP Police Verification Service"] },
+    { "icon": "🎓", "title": "शिक्षा एवं छात्र सेवाएं", "items": ["UP Scholarship (CD Filling)", "छात्रवृत्ति फॉर्म", "MSU Exam / Back Form", "Admit Card / Result निकलवाना", "पंजीकरण फीस जमा करवाना", "सरकारी नौकरी के फॉर्म भरवाना"] },
+    { "icon": "🪪", "title": "दस्तावेज़ एवं पहचान सेवाएं", "items": ["पैन कार्ड", "राशन कार्ड", "आधार कार्ड प्रिंट / पता अपडेट", "ड्राइविंग लाइसेंस", "पासपोर्ट बनवाना", "श्रमिक कार्ड / E-Shram Card", "उद्योग आधार", "खतौनी की नकल", "पेंशन फॉर्म"] },
+    { "icon": "🖨️", "title": "प्रिंटिंग एवं फोटो सेवाएं", "items": ["फोटो स्टेट (Photocopy)", "अर्जेंट फोटो", "पासपोर्ट साइज़ फोटो", "Lamination", "Document Formatting"] },
+    { "icon": "💳", "title": "बिल, बुकिंग एवं डिजिटल भुगतान", "items": ["बिजली का बिल भुगतान", "रेल टिकट बुकिंग (IRCTC)", "Bharat Bill Pay", "Mobile Recharge", "DigiPay से डिजिटल भुगतान सहायता"] }
+  ],
+  "faqs": [
+    { "q": "UP Scholarship की CD कहाँ भरी जाती है?", "a": "SHALOK KUMAR Jan Seva Kendra पर।" },
+    { "q": "सेवा का समय क्या है?", "a": "सुबह 7:00–8:00 बजे और शाम 5:00–8:00 बजे।" },
+    { "q": "क्या सभी सेवाएं रोज उपलब्ध हैं?", "a": "सेवा की उपलब्धता कार्य और संबंधित पोर्टल के अनुसार बदल सकती है। आने से पहले संपर्क करें।" },
+    { "q": "क्या Online Registration फॉर्म भरना ज़रूरी है?", "a": "हाँ, इससे आपकी सेवा जल्दी process होती है और हम आपको ईमेल पर confirm कर पाते हैं।" },
+    { "q": "आप से संपर्क कैसे करें?", "a": "आप हमें shalokkumarjsk@gmail.com पर ईमेल कर सकते हैं, या नीचे दिया गया संपर्क फॉर्म भर सकते हैं।" }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---- image reliability: if logo.png / banner-1.jpg fail to load
+     (wrong case, moved file, slow host), swap in a drawn placeholder
+     instead of a broken-image icon, so the page never looks broken ---- */
+  var FALLBACK_LOGO = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">' +
+    '<defs><radialGradient id="g" cx="35%" cy="30%">' +
+    '<stop offset="0%" stop-color="#e7c877"/><stop offset="55%" stop-color="#b9902e"/><stop offset="100%" stop-color="#8a6a1f"/>' +
+    '</radialGradient></defs>' +
+    '<circle cx="60" cy="60" r="58" fill="url(#g)"/>' +
+    '<circle cx="60" cy="60" r="46" fill="none" stroke="#0b0a08" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 5"/>' +
+    '<text x="60" y="72" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#0b0a08" text-anchor="middle">SK</text>' +
+    '</svg>'
+  );
+  var FALLBACK_BANNER = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220">' +
+    '<rect width="600" height="220" fill="#171308"/>' +
+    '<rect x="8" y="8" width="584" height="204" fill="none" stroke="#d9b65a" stroke-width="2"/>' +
+    '<text x="300" y="102" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#e7c877" text-anchor="middle">SHALOK KUMAR</text>' +
+    '<text x="300" y="140" font-family="Georgia,serif" font-size="22" fill="#faf6ec" text-anchor="middle">Jan Seva Kendra</text>' +
+    '</svg>'
+  );
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      if(this.dataset.fallbackApplied) return;
+      this.dataset.fallbackApplied = '1';
+      var isBanner = /banner|poster/i.test(this.alt) || /banner|poster/i.test(this.src);
+      this.src = isBanner ? FALLBACK_BANNER : FALLBACK_LOGO;
+    }, { once:true });
+  });
+
+  var CONFIG = JSON.parse(document.getElementById('jsk-config').textContent);
+
+  /* ---- apply contact details everywhere ---- */
+  var mailHref = 'mailto:' + CONFIG.email;
+  document.querySelectorAll('#navMail,#cMailBtn,#fabMail').forEach(function(el){ el.href = mailHref; });
+
+  var cEmail = document.getElementById('cEmail'); if(cEmail) cEmail.textContent = CONFIG.email;
+  ['cAddr','locAddr'].forEach(function(id){ var el = document.getElementById(id); if(el) el.textContent = CONFIG.address; });
+  var cNote = document.getElementById('cNote'); if(cNote && CONFIG.contactNote) cNote.textContent = 'ⓘ ' + CONFIG.contactNote;
+  ['footCscId','docCscId'].forEach(function(id){ var el = document.getElementById(id); if(el && CONFIG.cscId) el.textContent = CONFIG.cscId; });
+
+  document.querySelectorAll('#locMapsBtn,#locDirBtn,#cDirBtn,#footDirLink,#popLocBtn,#footLocIcon').forEach(function(el){
+    el.href = CONFIG.mapsUrl;
+  });
+  var locFrame = document.getElementById('locFrame'); if(locFrame) locFrame.src = CONFIG.mapsEmbedUrl;
+
+  ['hbMorning'].forEach(function(id){ document.getElementById(id).textContent = CONFIG.hours.morning.replace(' AM','').replace(' PM','') + (CONFIG.hours.morning.indexOf('AM')>-1?' AM':' PM'); });
+  document.getElementById('hbMorning').textContent = CONFIG.hours.morning;
+  document.getElementById('hbEvening').textContent = CONFIG.hours.evening;
+  document.getElementById('hoursMorning').textContent = CONFIG.hours.morning;
+  document.getElementById('hoursEvening').textContent = CONFIG.hours.evening;
+  document.getElementById('popMorning').textContent = CONFIG.hours.morning.replace(':00','');
+  document.getElementById('popEvening').textContent = CONFIG.hours.evening.replace(':00','');
+
+  /* ---- notice strip ---- */
+  var stripItems = CONFIG.notices.map(function(n){ return '<span>📢 ' + n.text + '</span>'; }).join('');
+  document.getElementById('stripTrack').innerHTML = stripItems + stripItems;
+
+  /* ---- notices list ---- */
+  var noticeHtml = CONFIG.notices.map(function(n){
+    return '<div class="notice-item">' +
+      '<div class="n-date">' + n.date + '</div>' +
+      '<p class="hi">' + n.text + '</p>' +
+      (n.isNew ? '<span class="n-badge">New</span>' : '') +
+    '</div>';
+  }).join('');
+  document.getElementById('noticeList').innerHTML = noticeHtml;
+
+  /* ---- services ---- */
+  var svcHtml = CONFIG.services.map(function(s){
+    var items = s.items.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+    return '<div class="svc-card"><div class="svc-icon">' + s.icon + '</div><h3 class="hi">' + s.title + '</h3><ul>' + items + '</ul></div>';
+  }).join('');
+  document.getElementById('servicesGrid').innerHTML = svcHtml;
+
+  /* ---- faqs ---- */
+  var faqHtml = CONFIG.faqs.map(function(f, i){
+    return '<div class="faq-item" data-i="' + i + '">' +
+      '<button class="faq-q"><span class="hi">' + f.q + '</span><span class="plus">+</span></button>' +
+      '<div class="faq-a"><p class="hi">' + f.a + '</p></div>' +
+    '</div>';
+  }).join('');
+  document.getElementById('faqList').innerHTML = faqHtml;
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* ---- mobile menu ---- */
+  var hamBtn = document.getElementById('hamBtn');
+  var mobilePanel = document.getElementById('mobilePanel');
+  var mobileClose = document.getElementById('mobileClose');
+  hamBtn.addEventListener('click', function(){ mobilePanel.classList.add('open'); });
+  mobileClose.addEventListener('click', function(){ mobilePanel.classList.remove('open'); });
+  document.querySelectorAll('.mnav').forEach(function(a){ a.addEventListener('click', function(){ mobilePanel.classList.remove('open'); }); });
+
+  /* ---- floating back-to-top ---- */
+  var fabTop = document.getElementById('fabTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ fabTop.classList.add('show'); } else { fabTop.classList.remove('show'); }
+  });
+  fabTop.addEventListener('click', function(e){ e.preventDefault(); window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* ---- popup: shows once per page load ---- */
+  var overlay = document.getElementById('overlay');
+  var popupSeen = false;
+  function openPopup(){ if(popupSeen) return; popupSeen = true; overlay.classList.add('show'); }
+  function closePopup(){ overlay.classList.remove('show'); }
+  setTimeout(openPopup, 900);
+  document.getElementById('popupClose').addEventListener('click', closePopup);
+  document.getElementById('popupCloseBtn').addEventListener('click', closePopup);
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) closePopup(); });
+  /* Note for the site owner: to stop the popup reappearing on every page
+     reload within the same visit, wrap the two localStorage lines below
+     back in once the site is hosted on your own domain:
+     if (!localStorage.getItem('jsk_notice_seen')) { openPopup(); localStorage.setItem('jsk_notice_seen','1'); } */
+
+  /* ---- contact form -> Email handoff ---- */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target;
+    var subject = 'Service Enquiry — ' + f.service.value;
+    var body = 'नाम: ' + f.name.value + '\n' +
+      'सेवा: ' + f.service.value + '\n' +
+      'संदेश: ' + (f.message.value || '-');
+    window.location.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+
+</body>
+</html>
