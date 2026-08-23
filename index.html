@@ -209,26 +209,6 @@
   @media (max-width:600px){ .img-marquee-track img{height:74px;} .img-marquee-track img[alt$="logo"]{height:58px; width:58px;} }
 
   /* ---------------- Services ---------------- */
-  <div class="page-title" style="text-align:center; padding:30px 15px 10px;">
-  <h1 style="margin:0; font-size:26px; color:#0A0A0A;">Online Service Registration</h1>
-  <p style="color:#555; margin-top:6px; font-size:14px;">
-    CSC ID: 441225430011 | Fill the form below to book your appointment for any government service
-  </p>
-</div>
-
-<div class="form-wrapper" style="max-width:750px; margin:20px auto 50px; padding:0 15px;">
-  <div class="form-card" style="background:#fff; border-radius:12px; box-shadow:0 2px 14px rgba(0,0,0,0.1); overflow:hidden;">
-    <iframe
-      src="https://docs.google.com/forms/d/e/1FAIpQLScq1o4Ky1fakcKGDPDpp03S3im7nBAvpH9rKQcUadj2_I5mIw/viewform?embedded=true"
-      title="Jan Seva Kendra Registration Form"
-      style="width:100%; height:1300px; border:none; display:block;">
-      Loading…
-    </iframe>
-  </div>
-  <p style="text-align:center; font-size:13px; color:#777; margin-top:12px;">
-    Form submit karne ke baad hum aapko WhatsApp / Call par appointment slot confirm karenge.
-  </p>
-</div>
   .cat-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:34px;}
   .cat-tab{
     padding:10px 18px; border-radius:999px; border:1.5px solid var(--paper-line); background:var(--white);
@@ -308,23 +288,6 @@
     background:#eef7f1; border:1px solid #cfe8da; font-size:.88rem; color:#1e5c3d; display:flex; gap:10px;
   }
 
-  <div style="max-width: 700px; margin: 30px auto; padding: 0 15px;">
-  <h2 style="text-align: center; color: #0A0A0A;">Online Service Registration</h2>
-  <p style="text-align: center; color: #555;">CSC ID: 441225430011 | Book your appointment for any government service</p>
-
-  <div style="position: relative; width: 100%; overflow: hidden; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-    <iframe
-      src="https://docs.google.com/forms/d/e/1FAIpQLScq1o4Ky1fakcKGDPDpp03S3im7nBAvpH9rKQcUadj2_I5mIw/viewform?embedded=true"
-      width="100%"
-      height="1200"
-      frameborder="0"
-      marginheight="0"
-      marginwidth="0"
-      style="border: none;">
-      Loading…
-    </iframe>
-  </div>
-</div>
   /* ---------------- Location ---------------- */
   .loc-grid{display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:stretch;}
   .loc-card{
@@ -751,9 +714,13 @@
           <div><b>Address</b><span id="cAddr" class="hi">आपका पूरा पता यहाँ जोड़ें</span></div>
         </div>
         <div class="contact-cta-row">
-          <a href="contact for service" id="cCallBtn" class="btn btn-green">Call Now</a>
-          <a href="https://docs.google.com/forms/d/1x05PLDIKPwJ68doCLr2r-QStY5gRSoAz9mTtpHc50hQ/viewform" id="cWaBtn" target="_blank" rel="noopener" class="btn btn-gold">WhatsApp Now</a>
+          <a href="tel:+910000000000" id="cCallBtn" class="btn btn-green">Call Now</a>
+          <a href="https://wa.me/910000000000" id="cWaBtn" target="_blank" rel="noopener" class="btn btn-gold">WhatsApp Now</a>
           <a href="#" id="cDirBtn" target="_blank" rel="noopener" class="btn btn-ink">Get Directions</a>
+        </div>
+        <div class="contact-cta-row">
+          <a href="https://docs.google.com/forms/d/1x05PLDIKPwJ68doCLr2r-QStY5gRSoAz9mTtpHc50hQ/viewform" id="cFormBtn" target="_blank" rel="noopener" class="btn btn-ink">📝 Online Registration Form</a>
+          <a href="https://drive.google.com/file/d/1ZSrfnGKbhdV0I0Vrqo2SHtqW4WUBEGbc/view?usp=drivesdk" id="cConsentBtn" target="_blank" rel="noopener" class="btn btn-ghost" style="border-color:var(--paper-line); color:#4a4436;">📄 Consent / Self-Declaration Form</a>
         </div>
         <p class="hi" id="cNote" style="font-size:.82rem; color:var(--muted); margin-top:2px;"></p>
       </div>
@@ -854,6 +821,8 @@
         <a href="tel:+910000000000">📞 Call</a>
         <a href="https://wa.me/910000000000" target="_blank" rel="noopener">💬 WhatsApp</a>
         <a href="#" id="footDirLink" target="_blank" rel="noopener">📍 Location</a>
+        <a href="#" id="footFormLink" target="_blank" rel="noopener">📝 Registration Form</a>
+        <a href="#" id="footConsentLink" target="_blank" rel="noopener">📄 Consent Form</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -910,8 +879,10 @@
   "contactNote": "यह नंबर केवल सेवा समय (सुबह 7–8 बजे एवं शाम 5–8 बजे) के दौरान WhatsApp के लिए उपलब्ध है।",
   "cscId": "441225430011",
   "address": "Village and Post Nagrajpur, Behat Road, Saharanpur – 247001, Uttar Pradesh",
-  "mapsUrl": "https://maps.google.com/?q=Nagrajpur+Behat+Road+Saharanpur+247001+Uttar+Pradesh",
-  "mapsEmbedUrl": "https://maps.google.com/maps?q=Nagrajpur%2C%20Behat%20Road%2C%20Saharanpur%2C%20247001%2C%20Uttar%20Pradesh&t=&z=14&ie=UTF8&iwloc=&output=embed",
+  "mapsUrl": "https://maps.app.goo.gl/9Fw7pTbE6rALHaB37",
+  "mapsEmbedUrl": "https://maps.google.com/maps?q=Shalok+Kumar+Jan+Seva+Kendra%2C+Saharanpur+Rd+-+Behat%2C+Saharanpur%2C+Kolki+Ranghad%2C+Uttar+Pradesh+247001&t=&z=15&ie=UTF8&iwloc=&output=embed",
+  "formUrl": "https://docs.google.com/forms/d/1x05PLDIKPwJ68doCLr2r-QStY5gRSoAz9mTtpHc50hQ/viewform",
+  "consentUrl": "https://drive.google.com/file/d/1ZSrfnGKbhdV0I0Vrqo2SHtqW4WUBEGbc/view?usp=drivesdk",
   "hours": { "morning": "7:00 AM – 8:00 AM", "evening": "5:00 PM – 8:00 PM" },
   "notices": [
     { "date": "18 Aug", "text": "UP Scholarship के लिए CD भरने का कार्य SHALOK KUMAR Jan Seva Kendra पर किया जाता है।", "isNew": true },
@@ -988,6 +959,10 @@
   });
   var popContact = document.getElementById('popContactBtn'); if(popContact) popContact.href = waHref;
   var locFrame = document.getElementById('locFrame'); if(locFrame) locFrame.src = CONFIG.mapsEmbedUrl;
+  var cFormBtn = document.getElementById('cFormBtn'); if(cFormBtn && CONFIG.formUrl) cFormBtn.href = CONFIG.formUrl;
+  var cConsentBtn = document.getElementById('cConsentBtn'); if(cConsentBtn && CONFIG.consentUrl) cConsentBtn.href = CONFIG.consentUrl;
+  var footFormLink = document.getElementById('footFormLink'); if(footFormLink && CONFIG.formUrl) footFormLink.href = CONFIG.formUrl;
+  var footConsentLink = document.getElementById('footConsentLink'); if(footConsentLink && CONFIG.consentUrl) footConsentLink.href = CONFIG.consentUrl;
 
   ['hbMorning'].forEach(function(id){ document.getElementById(id).textContent = CONFIG.hours.morning.replace(' AM','').replace(' PM','') + (CONFIG.hours.morning.indexOf('AM')>-1?' AM':' PM'); });
   document.getElementById('hbMorning').textContent = CONFIG.hours.morning;
